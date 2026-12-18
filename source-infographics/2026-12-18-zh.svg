@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#020815"/><stop offset=".56" stop-color="#0a2340"/><stop offset="1" stop-color="#173f62"/></linearGradient>
+  <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8bd7f4"/><stop offset=".08" stop-color="#247aa9"/><stop offset=".45" stop-color="#0b3355"/><stop offset="1" stop-color="#07172d"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d4563"/><stop offset="1" stop-color="#071b30"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1c7"/><stop offset=".4" stop-color="#b5c6d1"/><stop offset="1" stop-color="#556879"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4c36a"/><stop offset="1" stop-color="#8e5523"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6de5ff" stop-opacity=".44"/><stop offset="1" stop-color="#3a9fda" stop-opacity=".03"/></linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#102b45"/><stop offset="1" stop-color="#091b30"/></linearGradient>
+</defs>
+<rect width="1080" height="1920" fill="#07111f"/>
+<rect width="1080" height="650" fill="url(#sky)"/>
+<g fill="#d9efff" opacity=".85">
+  <circle cx="82" cy="80" r="2"/><circle cx="174" cy="142" r="2"/><circle cx="295" cy="69" r="1.8"/><circle cx="430" cy="118" r="1.5"/><circle cx="548" cy="67" r="2"/>
+  <circle cx="690" cy="103" r="1.5"/><circle cx="815" cy="63" r="2"/><circle cx="964" cy="124" r="1.7"/><circle cx="1015" cy="54" r="1.5"/>
+  <circle cx="55" cy="264" r="1.5"/><circle cx="250" cy="232" r="2"/><circle cx="375" cy="188" r="1.4"/><circle cx="570" cy="235" r="1.7"/>
+  <circle cx="760" cy="202" r="1.6"/><circle cx="912" cy="270" r="2"/><circle cx="1020" cy="220" r="1.4"/>
+  <circle cx="132" cy="395" r="1.6"/><circle cx="310" cy="365" r="1.4"/><circle cx="875" cy="388" r="1.7"/><circle cx="1004" cy="445" r="1.5"/>
+</g>
+<circle cx="720" cy="870" r="460" fill="url(#earth)"/>
+<path d="M262 584 Q495 505 735 545 Q901 568 1080 635 L1080 678 L0 678 L0 631 Q130 590 262 584Z" fill="#bdefff" opacity=".36"/>
+<path d="M0 615 Q248 555 447 584 Q737 626 1080 570" fill="none" stroke="#8ce2ff" stroke-width="5" opacity=".8"/>
+<path d="M0 637 Q260 590 470 622 Q768 659 1080 603 L1080 1920 L0 1920Z" fill="#071321" opacity=".98"/>
+<path d="M560 370 L710 370 L960 652 L310 652Z" fill="url(#beam)" opacity=".7"/>
+<g transform="translate(0 0)">
+  <rect x="175" y="267" width="235" height="112" rx="7" fill="#102e4e" stroke="#8daec5" stroke-width="5"/>
+  <g stroke="#3c719a" stroke-width="3" opacity=".85"><path d="M214 267V379 M253 267V379 M292 267V379 M331 267V379 M370 267V379 M175 304H410 M175 342H410"/></g>
+  <rect x="680" y="230" width="235" height="112" rx="7" fill="#102e4e" stroke="#8daec5" stroke-width="5"/>
+  <g stroke="#3c719a" stroke-width="3" opacity=".85"><path d="M719 230V342 M758 230V342 M797 230V342 M836 230V342 M875 230V342 M680 267H915 M680 305H915"/></g>
+  <path d="M405 316 L470 316 M625 300 L681 286" stroke="#b8cbd9" stroke-width="13"/>
+  <rect x="452" y="265" width="226" height="145" rx="22" fill="url(#metal)" stroke="#d7e6ef" stroke-width="5"/>
+  <rect x="483" y="282" width="160" height="110" rx="12" fill="url(#gold)"/>
+  <rect x="500" y="295" width="45" height="82" fill="#f7d38b" opacity=".4"/>
+  <rect x="649" y="292" width="35" height="88" rx="8" fill="#71899a"/>
+  <path d="M558 266 L572 205 L586 266" fill="none" stroke="#d9e7ee" stroke-width="7"/>
+  <circle cx="572" cy="203" r="10" fill="#e7f4fb"/>
+  <path d="M456 355 L394 408 L467 397" fill="#738b9c" stroke="#d3e1e8" stroke-width="4"/>
+  <ellipse cx="571" cy="416" rx="86" ry="16" fill="#0b1c2c" opacity=".7"/>
+</g>
+<rect y="650" width="1080" height="1270" fill="#071321" opacity=".985"/>
+<text x="72" y="730" fill="#cfe5f3" font-family="Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" letter-spacing="2">GLOBAL SPACE INTELLIGENCE</text>
+<text x="1008" y="730" text-anchor="end" fill="#8bb4cc" font-family="Noto Sans CJK SC, sans-serif" font-size="25">2026年12月18日</text>
+<rect x="72" y="768" width="285" height="58" rx="29" fill="#087b9b"/>
+<text x="214" y="807" text-anchor="middle" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700">商业航天 · 全球雷达</text>
+<text x="72" y="925" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="64" font-weight="800">MDA CHORUS 获得印度</text>
+<text x="72" y="1000" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="64" font-weight="800">多年期 SAR 数据合同</text>
+<text x="72" y="1062" fill="#50d5ec" font-family="Noto Sans CJK SC, sans-serif" font-size="30">星座仍在调试，商业运营预计2027年开始</text>
+<g>
+  <rect x="72" y="1110" width="280" height="150" rx="20" fill="url(#card)" stroke="#47738e" stroke-width="2"/>
+  <rect x="400" y="1110" width="280" height="150" rx="20" fill="url(#card)" stroke="#47738e" stroke-width="2"/>
+  <rect x="728" y="1110" width="280" height="150" rx="20" fill="url(#card)" stroke="#47738e" stroke-width="2"/>
+  <text x="98" y="1157" fill="#a7c0d1" font-family="Noto Sans CJK SC, sans-serif" font-size="24">合同期限</text>
+  <text x="98" y="1227" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="48" font-weight="800">多年期</text>
+  <text x="426" y="1157" fill="#a7c0d1" font-family="Noto Sans CJK SC, sans-serif" font-size="24">客户所在地</text>
+  <text x="426" y="1227" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="48" font-weight="800">印度</text>
+  <text x="754" y="1157" fill="#a7c0d1" font-family="Noto Sans CJK SC, sans-serif" font-size="24">合同金额</text>
+  <text x="754" y="1227" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="48" font-weight="800">未披露</text>
+</g>
+<text x="72" y="1340" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="31" font-weight="700">数据范围：CHORUS 与 RADARSAT-2</text>
+<text x="72" y="1390" fill="#c0d0dc" font-family="Noto Sans CJK SC, sans-serif" font-size="27">这是CHORUS于12月4日发射后披露的首个新客户合同，</text>
+<text x="72" y="1433" fill="#c0d0dc" font-family="Noto Sans CJK SC, sans-serif" font-size="27">并将此前的数据意向函转为正式合同。</text>
+<path d="M72 1475 H1008" stroke="#42617a" stroke-width="2"/>
+<text x="72" y="1530" fill="#4ad6ea" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700">产业意义</text>
+<text x="72" y="1590" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700">商业遥感竞争，正从“卫星部署”延伸到</text>
+<text x="72" y="1636" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700">“持续数据服务与客户续约”。</text>
+<rect x="72" y="1680" width="936" height="88" rx="18" fill="#15506b"/>
+<text x="98" y="1737" fill="#ffffff" font-family="Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700">下一步观察：数据交付 · 客户续约 · 收入兑现</text>
+<text x="72" y="1825" fill="#95acbd" font-family="Noto Sans CJK SC, sans-serif" font-size="21">来源：MDA SPACE · 公告日期 2026.12.17 · AI概念视觉，非新闻现场照片</text>
+</svg>

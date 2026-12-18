@@ -15,7 +15,7 @@ if not sources:
 
 for source in sources:
     stem = source.stem
-    if not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}-(zh|en)", stem):
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-(zh|en)", stem):
         print(f"Skip unexpected SVG name: {source}")
         continue
 

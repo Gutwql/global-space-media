@@ -47,3 +47,30 @@ jobs:
           fi
           git commit -m "[skip ci] Render bilingual space infographic JPEGs"
           git push origin HEAD:main
+
+      - name: Verify public raw JPEGs
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/public-jpegs
+          for svg in source-infographics/*.svg; do
+            stem="$(basename "$svg" .svg)"
+            url="https://raw.githubusercontent.com/Gutwql/global-space-media/main/images/${stem}.jpg"
+            output="/tmp/public-jpegs/${stem}.jpg"
+            echo "Verifying $url"
+            curl --fail --location --silent --show-error --retry 5 --retry-all-errors --retry-delay 3 "$url" -o "$output"
+            python - "$output" "images/${stem}.jpg" <<'PY'
+          from pathlib import Path
+          import sys
+          from PIL import Image
+          downloaded = Path(sys.argv[1])
+          local = Path(sys.argv[2])
+          if not downloaded.exists() or downloaded.stat().st_size == 0:
+              raise SystemExit(f"Empty public response: {downloaded}")
+          if downloaded.read_bytes() != local.read_bytes():
+              raise SystemExit(f"Public bytes differ from committed JPEG: {downloaded}")
+          with Image.open(downloaded) as im:
+              if im.format != "JPEG" or im.size != (1080, 1920):
+                  raise SystemExit(f"Invalid public image: format={im.format}, size={im.size}")
+          print(f"Verified {downloaded}: {downloaded.stat().st_size} bytes, JPEG 1080x1920")
+          PY
+          done

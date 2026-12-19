@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07152d"/><stop offset="1" stop-color="#123d5b"/></linearGradient><linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3de0d0" stop-opacity=".85"/><stop offset="1" stop-color="#5c8cff" stop-opacity=".2"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><circle cx="930" cy="250" r="210" fill="url(#orb)" opacity=".22"/><circle cx="930" cy="250" r="150" fill="none" stroke="#7ce6e1" stroke-width="2" opacity=".45"/><path d="M0 470 Q300 370 580 500 T1080 420" fill="none" stroke="#3de0d0" stroke-width="3" opacity=".35"/>
+<g font-family="Arial, sans-serif" fill="#f5f8ff">
+<text x="76" y="105" font-size="30" letter-spacing="4" fill="#7ce6e1">GLOBAL SPACE INTELLIGENCE</text><text x="76" y="158" font-size="28" fill="#b9c9da">19 DECEMBER 2026  ·  COMMERCIAL SPACE</text>
+<text x="76" y="300" font-size="64" font-weight="700">Rocket Lab closes</text><text x="76" y="380" font-size="64" font-weight="700">Iridium acquisition</text><text x="76" y="455" font-size="34" fill="#7ce6e1">A launch maker moves into satellite operations</text>
+<rect x="60" y="535" width="960" height="500" rx="28" fill="#0c2942" stroke="#3b7890" stroke-width="2"/>
+<text x="100" y="610" font-size="30" fill="#7ce6e1">THREE VERIFIED FACTS</text>
+<text x="100" y="690" font-size="39" font-weight="700">01  Deal closed on Dec. 17</text><text x="100" y="740" font-size="28" fill="#d0deeb">Iridium now operates as a Rocket Lab company.</text>
+<text x="100" y="835" font-size="39" font-weight="700">02  A 66-satellite LEO network</text><text x="100" y="885" font-size="28" fill="#d0deeb">Global voice, data, IoT and PNT services.</text>
+<text x="100" y="980" font-size="39" font-weight="700">03  More than 2.62M active subscribers</text><text x="100" y="1025" font-size="26" fill="#d0deeb">Company-reported installed customer base.</text>
+<rect x="60" y="1080" width="960" height="330" rx="28" fill="#153b54" stroke="#3b7890" stroke-width="2"/>
+<text x="100" y="1155" font-size="30" fill="#7ce6e1">RELATED EXECUTION MILESTONE</text><text x="100" y="1235" font-size="37" font-weight="700">First mission under a $266M contract</text><text x="100" y="1295" font-size="28" fill="#d0deeb">HASTE flew the first U.S. Space Force mission on Dec. 16.</text><text x="100" y="1345" font-size="28" fill="#d0deeb">The deal covers 12 suborbital launches, plus up to 6 options.</text>
+<rect x="60" y="1455" width="960" height="235" rx="28" fill="#092238" stroke="#3de0d0" stroke-width="2"/>
+<text x="100" y="1530" font-size="30" fill="#7ce6e1">INDUSTRY IMPLICATION</text><text x="100" y="1595" font-size="30">Manufacturing, launch, constellation assets and</text><text x="100" y="1640" font-size="30">customer services now sit within one business.</text>
+<text x="76" y="1765" font-size="34" font-weight="700" fill="#7ce6e1">Takeaway: from reaching orbit to running services</text>
+<text x="76" y="1830" font-size="23" fill="#b9c9da">Sources: Rocket Lab | SEC | Iridium | 17–18 Dec 2026</text>
+<text x="76" y="1872" font-size="20" fill="#9fb4c8">Original vector infographic · Company-reported figures · Not a news photo</text></g></svg>

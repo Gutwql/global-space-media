@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "source-infographics/*.svg"
+      - ".github/workflows/render-infographics.yml"
   workflow_dispatch:
 
 permissions:
@@ -57,6 +58,9 @@ jobs:
             url="https://raw.githubusercontent.com/Gutwql/global-space-media/main/images/${stem}.jpg"
             output="/tmp/public-jpegs/${stem}.jpg"
             echo "Verifying $url"
+            headers=$(curl --fail --location --silent --show-error --retry 5 --retry-all-errors --retry-delay 3 --head -o /dev/null -w "%{http_code}|%{content_type}" "$url")
+            echo "Public response headers: $headers"
+            if [[ "$headers" != 200\|image/jpeg* ]]; then echo "Unexpected public HTTP status or Content-Type: $headers"; exit 1; fi
             curl --fail --location --silent --show-error --retry 5 --retry-all-errors --retry-delay 3 "$url" -o "$output"
             python - "$output" "images/${stem}.jpg" <<'PY'
           from pathlib import Path

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07152d"/><stop offset="1" stop-color="#123d5b"/></linearGradient><linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3de0d0" stop-opacity=".85"/><stop offset="1" stop-color="#5c8cff" stop-opacity=".2"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><circle cx="930" cy="250" r="210" fill="url(#orb)" opacity=".22"/><circle cx="930" cy="250" r="150" fill="none" stroke="#7ce6e1" stroke-width="2" opacity=".45"/><path d="M0 470 Q300 370 580 500 T1080 420" fill="none" stroke="#3de0d0" stroke-width="3" opacity=".35"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#f5f8ff">
+<text x="76" y="105" font-size="30" letter-spacing="4" fill="#7ce6e1">GLOBAL SPACE INTELLIGENCE</text><text x="76" y="158" font-size="28" fill="#b9c9da">2026年12月19日  ·  全球商业航天</text>
+<text x="76" y="300" font-size="64" font-weight="700">Rocket Lab完成</text><text x="76" y="380" font-size="64" font-weight="700">Iridium收购</text><text x="76" y="455" font-size="34" fill="#7ce6e1">从发射与制造，走向卫星网络运营</text>
+<rect x="60" y="535" width="960" height="500" rx="28" fill="#0c2942" stroke="#3b7890" stroke-width="2"/>
+<text x="100" y="610" font-size="30" fill="#7ce6e1">三条关键事实</text>
+<text x="100" y="690" font-size="39" font-weight="700">01  收购于12月17日完成</text><text x="100" y="740" font-size="28" fill="#d0deeb">Iridium成为 Rocket Lab 旗下公司</text>
+<text x="100" y="835" font-size="39" font-weight="700">02  接入66颗低轨卫星网络</text><text x="100" y="885" font-size="28" fill="#d0deeb">覆盖全球语音、数据、IoT与PNT服务</text>
+<text x="100" y="980" font-size="39" font-weight="700">03  服务超过262万活跃用户</text><text x="100" y="1025" font-size="26" fill="#d0deeb">以上为公司披露数据；非新增用户</text>
+<rect x="60" y="1080" width="960" height="330" rx="28" fill="#153b54" stroke="#3b7890" stroke-width="2"/>
+<text x="100" y="1155" font-size="30" fill="#7ce6e1">同步进展｜发射业务兑现</text><text x="100" y="1235" font-size="37" font-weight="700">首项2.66亿美元合同任务完成</text><text x="100" y="1295" font-size="28" fill="#d0deeb">HASTE于12月16日完成美国太空军首项任务；</text><text x="100" y="1345" font-size="28" fill="#d0deeb">合同涵盖12次亚轨道发射，另有最多6次选项。</text>
+<rect x="60" y="1455" width="960" height="235" rx="28" fill="#092238" stroke="#3de0d0" stroke-width="2"/>
+<text x="100" y="1530" font-size="30" fill="#7ce6e1">产业影响</text><text x="100" y="1595" font-size="30">Rocket Lab把制造、发射、星座资产与</text><text x="100" y="1640" font-size="30">终端服务整合到同一体系，收入结构更趋多元。</text>
+<text x="76" y="1765" font-size="34" font-weight="700" fill="#7ce6e1">带走观点：从卖“上天能力”到经营“在轨服务”</text>
+<text x="76" y="1830" font-size="23" fill="#b9c9da">来源：Rocket Lab｜SEC｜Iridium｜2026-12-17/18</text>
+<text x="76" y="1872" font-size="20" fill="#9fb4c8">原创矢量信息图 · 公司披露数据 · 非新闻现场照片</text></g></svg>

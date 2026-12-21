@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061329"/><stop offset="1" stop-color="#123b55"/></linearGradient><linearGradient id="glow"><stop stop-color="#39d7c8" stop-opacity=".7"/><stop offset="1" stop-color="#4777bd" stop-opacity=".08"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><circle cx="880" cy="290" r="240" fill="url(#glow)" opacity=".4"/><path d="M0 500 Q250 390 520 510 T1080 430" stroke="#51d5ce" stroke-width="3" opacity=".3" fill="none"/><path d="M760 180 L910 80 L1000 185 L910 290Z" fill="none" stroke="#69d9d0" stroke-width="3" opacity=".3"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#f5f8ff">
+<text x="72" y="100" font-size="30" letter-spacing="4" fill="#78e2d7">GLOBAL SPACE INTELLIGENCE</text><text x="72" y="155" font-size="28" fill="#b8cadb">2026年12月20日｜周日补刊</text>
+<text x="72" y="300" font-size="66" font-weight="700">Starship Flight 16</text><text x="72" y="385" font-size="66" font-weight="700">再度推迟</text><text x="72" y="455" font-size="33" fill="#78e2d7">地面设备问题与天气因素打断发射尝试</text>
+<rect x="56" y="535" width="968" height="545" rx="30" fill="#0b2942" stroke="#397b91" stroke-width="2"/>
+<text x="100" y="610" font-size="32" fill="#78e2d7">三条关键事实</text>
+<text x="100" y="700" font-size="42" font-weight="700">01｜12月20日未能发射</text><text x="100" y="752" font-size="28" fill="#d0deeb">SpaceX原定当天尝试第16次综合飞行测试</text>
+<text x="100" y="850" font-size="42" font-weight="700">02｜地面设备出现燃料泄漏</text><text x="100" y="902" font-size="28" fill="#d0deeb">AP报道地面设备泄漏；Reuters另提天气与航道船舶</text>
+<text x="100" y="1000" font-size="42" font-weight="700">03｜核心目标仍是双级回收</text><text x="100" y="1052" font-size="28" fill="#d0deeb">任务计划部署24颗Starlink V3，并尝试双级塔架回收</text>
+<rect x="56" y="1120" width="968" height="300" rx="30" fill="#153a52" stroke="#397b91" stroke-width="2"/>
+<text x="100" y="1195" font-size="32" fill="#78e2d7">全球雷达｜欧洲 VA272</text>
+<text x="100" y="1270" font-size="36" font-weight="700">Ariane 6因高空风况再次延期</text>
+<text x="100" y="1330" font-size="28" fill="#d0deeb">MetOp-SGB1任务改至12月21日库鲁当地21:36</text><text x="100" y="1375" font-size="28" fill="#d0deeb">对应12月22日00:36 UTC；卫星与火箭安全</text>
+<rect x="56" y="1460" width="968" height="230" rx="30" fill="#092238" stroke="#43cfc4" stroke-width="2"/>
+<text x="100" y="1535" font-size="32" fill="#78e2d7">产业影响</text><text x="100" y="1600" font-size="30">高频、全复用发射的价值取决于地面系统、</text><text x="100" y="1645" font-size="30">天气窗口与飞行器状态共同形成的可靠性。</text>
+<text x="72" y="1765" font-size="34" font-weight="700" fill="#78e2d7">带走观点：复用能力必须先转化为稳定发射节奏</text>
+<text x="72" y="1830" font-size="23" fill="#b8cadb">来源：SpaceX｜Reuters｜AP｜Arianespace</text>
+<text x="72" y="1872" font-size="20" fill="#9fb4c8">事件状态：延期，非发射成功｜原创矢量信息图</text></g></svg>

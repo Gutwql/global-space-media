@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#12365A"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39D0C3"/><stop offset="1" stop-color="#68A7FF"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<circle cx="930" cy="185" r="220" fill="#1C5D82" opacity=".18"/><circle cx="930" cy="185" r="150" fill="none" stroke="#63D9D0" stroke-width="2" opacity=".35"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#F4F8FC">
+<text x="76" y="100" font-size="30" letter-spacing="5" fill="#6DE1D5">GLOBAL SPACE INTELLIGENCE</text>
+<text x="76" y="160" font-size="27" fill="#A9C5DA">12月22日 · 周二早间研究</text>
+<text x="76" y="270" font-size="66" font-weight="700">卫星直连手机</text><text x="76" y="350" font-size="66" font-weight="700">进入运营商主战场</text>
+<rect x="76" y="395" width="928" height="5" rx="2" fill="url(#a)"/>
+<text x="76" y="465" font-size="34" font-weight="700" fill="#73E1D6">导语</text>
+<text x="76" y="525" font-size="30">美国AT&amp;T、T-Mobile与Verizon组成的合资企业</text>
+<text x="76" y="570" font-size="30">选定AST SpaceMobile为首个直连设备卫星伙伴。</text>
+<text x="76" y="615" font-size="30">竞争焦点正从“谁拥有卫星”转向“谁能接入</text>
+<text x="76" y="660" font-size="30">运营商频谱、网络核心与现有手机用户”。</text>
+<text x="76" y="755" font-size="36" font-weight="700">三条核验事实</text>
+<circle cx="92" cy="820" r="9" fill="#54D9CE"/><text x="125" y="832" font-size="29">1｜合作目前为原则性协议，仍待最终合同；</text><text x="125" y="875" font-size="29">并非已经全面商用，也不是排他合作。</text>
+<circle cx="92" cy="945" r="9" fill="#54D9CE"/><text x="125" y="957" font-size="29">2｜服务计划使用运营商频谱，目标是让现有</text><text x="125" y="1000" font-size="29">兼容手机在地面网络覆盖不到的区域接入。</text>
+<circle cx="92" cy="1070" r="9" fill="#54D9CE"/><text x="125" y="1082" font-size="29">3｜AST称目前有13颗卫星在轨；商业服务</text><text x="125" y="1125" font-size="29">目标为2027年，仍取决于发射与监管审批。</text>
+<rect x="76" y="1195" width="928" height="250" rx="22" fill="#153D5A" stroke="#347C91" stroke-width="2"/>
+<text x="112" y="1260" font-size="35" font-weight="700" fill="#73E1D6">产业影响</text>
+<text x="112" y="1320" font-size="29">运营商掌握用户、频谱和核心网，卫星公司</text>
+<text x="112" y="1365" font-size="29">提供覆盖增量。未来价值取决于终端兼容性、</text>
+<text x="112" y="1410" font-size="29">卫星部署速度、网络切换体验及批发合作模式。</text>
+<text x="76" y="1520" font-size="35" font-weight="700" fill="#73E1D6">结论</text>
+<text x="76" y="1578" font-size="30">这是一项重要的渠道与基础设施合作信号，</text>
+<text x="76" y="1623" font-size="30">但距离稳定、连续的商业服务仍有执行门槛。</text>
+<text x="76" y="1715" font-size="32" font-weight="700">一句话：卫星网络正在成为移动通信的延伸层。</text>
+<text x="76" y="1800" font-size="21" fill="#A9C5DA">来源：T-Mobile/合资企业公告（12月21日）；Reuters（12月21日）；Via Satellite（12月21日）</text>
+<text x="76" y="1845" font-size="20" fill="#8EABC3">global_space_inf · 事实、计划与分析分开标注</text>
+</g></svg>

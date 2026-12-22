@@ -1,0 +1,100 @@
+name: Render bilingual space brief JPEGs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "images/source/*.svg"
+      - ".github/workflows/render-svg-jpegs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install renderer
+        run: npm install --no-save sharp
+
+      - name: Render SVG sources to RGB JPEG
+        run: |
+          node <<'NODE'
+          const sharp = require('sharp');
+          const fs = require('fs');
+          const path = require('path');
+          (async () => {
+            for (const lang of ['zh', 'en']) {
+              const input = `images/source/2026-12-22-${lang}.svg`;
+              const output = `images/2026-12-22-${lang}.jpg`;
+              if (!fs.existsSync(input)) throw new Error(`Missing source: ${input}`);
+              await sharp(input, { density: 192 })
+                .resize(1080, 1920, { fit: 'fill' })
+                .flatten({ background: '#071426' })
+                .toColourspace('srgb')
+                .jpeg({ quality: 92, mozjpeg: true, chromaSubsampling: '4:4:4' })
+                .toFile(output);
+              const meta = await sharp(output).metadata();
+              if (meta.width !== 1080 || meta.height !== 1920 || meta.format !== 'jpeg' || meta.space !== 'srgb' || meta.channels !== 3) {
+                throw new Error(`Invalid output ${output}: ${JSON.stringify(meta)}`);
+              }
+              await sharp(output).rotate().jpeg().toBuffer();
+              console.log(`PASS ${output}: ${meta.width}x${meta.height}, ${meta.format}, ${meta.space}, ${meta.channels} channels`);
+            }
+          })().catch(e => { console.error(e); process.exit(1); });
+          NODE
+
+      - name: Commit rendered JPEGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/2026-12-22-zh.jpg images/2026-12-22-en.jpg
+          git commit -m "Render 2026-12-22 bilingual brief JPEGs" || echo "No JPEG changes to commit"
+          git push
+
+      - name: Verify public raw URLs and decode JPEGs
+        run: |
+          node <<'NODE'
+          const sharp = require('sharp');
+          const urls = [
+            'https://raw.githubusercontent.com/Gutwql/global-space-media/main/images/2026-12-22-zh.jpg',
+            'https://raw.githubusercontent.com/Gutwql/global-space-media/main/images/2026-12-22-en.jpg'
+          ];
+          const sleep = ms => new Promise(r => setTimeout(r, ms));
+          (async () => {
+            for (const url of urls) {
+              let ok = false;
+              for (let attempt = 1; attempt <= 5; attempt++) {
+                try {
+                  const res = await fetch(url, { method: 'GET', cache: 'no-store' });
+                  const type = (res.headers.get('content-type') || '').split(';')[0].trim().toLowerCase();
+                  if (res.status !== 200 || type !== 'image/jpeg') throw new Error(`HTTP ${res.status}, content-type ${type}`);
+                  const bytes = Buffer.from(await res.arrayBuffer());
+                  const meta = await sharp(bytes).metadata();
+                  if (meta.format !== 'jpeg' || meta.width !== 1080 || meta.height !== 1920 || meta.space !== 'srgb' || meta.channels !== 3) {
+                    throw new Error(`Invalid decoded JPEG: ${JSON.stringify(meta)}`);
+                  }
+                  console.log(`PASS ${url} HTTP 200 image/jpeg decoded ${meta.width}x${meta.height} RGB`);
+                  ok = true;
+                  break;
+                } catch (e) {
+                  console.log(`Attempt ${attempt}: ${e.message}`);
+                  if (attempt < 5) await sleep(5000);
+                }
+              }
+              if (!ok) throw new Error(`Raw URL verification failed: ${url}`);
+            }
+          })().catch(e => { console.error(e); process.exit(1); });
+          NODE

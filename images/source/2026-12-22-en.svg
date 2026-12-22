@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#12365A"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39D0C3"/><stop offset="1" stop-color="#68A7FF"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<circle cx="930" cy="185" r="220" fill="#1C5D82" opacity=".18"/><circle cx="930" cy="185" r="150" fill="none" stroke="#63D9D0" stroke-width="2" opacity=".35"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#F4F8FC">
+<text x="76" y="100" font-size="30" letter-spacing="5" fill="#6DE1D5">GLOBAL SPACE INTELLIGENCE</text>
+<text x="76" y="160" font-size="27" fill="#A9C5DA">DECEMBER 22 · MORNING BRIEF</text>
+<text x="76" y="270" font-size="66" font-weight="700">Satellite-to-phone</text><text x="76" y="350" font-size="66" font-weight="700">moves into carrier networks</text>
+<rect x="76" y="395" width="928" height="5" rx="2" fill="url(#a)"/>
+<text x="76" y="465" font-size="34" font-weight="700" fill="#73E1D6">THE LEAD</text>
+<text x="76" y="525" font-size="29">The AT&amp;T–T-Mobile–Verizon joint venture has</text>
+<text x="76" y="570" font-size="29">selected AST SpaceMobile as its first direct-to-device</text>
+<text x="76" y="615" font-size="29">satellite partner. The contest is shifting from owning</text>
+<text x="76" y="660" font-size="29">space assets to integrating spectrum, carrier cores</text>
+<text x="76" y="705" font-size="29">and the phones people already use.</text>
+<text x="76" y="790" font-size="36" font-weight="700">THREE VERIFIED FACTS</text>
+<circle cx="92" cy="855" r="9" fill="#54D9CE"/><text x="125" y="867" font-size="28">1 | The agreement is in principle, pending definitive</text><text x="125" y="910" font-size="28">contracts. It is non-exclusive, not a launched service.</text>
+<circle cx="92" cy="980" r="9" fill="#54D9CE"/><text x="125" y="992" font-size="28">2 | The planned service will use carrier spectrum and</text><text x="125" y="1035" font-size="28">aim to reach compatible existing phones beyond towers.</text>
+<circle cx="92" cy="1105" r="9" fill="#54D9CE"/><text x="125" y="1117" font-size="28">3 | AST says 13 satellites are currently in orbit. It</text><text x="125" y="1160" font-size="28">targets commercial service in 2027, subject to launches</text><text x="125" y="1203" font-size="28">and regulatory approvals.</text>
+<rect x="76" y="1260" width="928" height="245" rx="22" fill="#153D5A" stroke="#347C91" stroke-width="2"/>
+<text x="112" y="1325" font-size="35" font-weight="700" fill="#73E1D6">INDUSTRY IMPLICATION</text>
+<text x="112" y="1385" font-size="28">Carriers bring customers, spectrum and core networks;</text>
+<text x="112" y="1430" font-size="28">satellite operators add coverage. Value will depend on</text>
+<text x="112" y="1475" font-size="28">device compatibility, deployment pace, handoffs and</text>
+<text x="112" y="1520" font-size="28">the economics of wholesale network partnerships.</text>
+<text x="76" y="1610" font-size="35" font-weight="700" fill="#73E1D6">BOTTOM LINE</text>
+<text x="76" y="1668" font-size="29">A meaningful distribution and infrastructure signal,</text>
+<text x="76" y="1713" font-size="29">but dependable commercial coverage still faces</text>
+<text x="76" y="1758" font-size="29">execution, launch and regulatory hurdles.</text>
+<text x="76" y="1820" font-size="20" fill="#A9C5DA">Sources: T-Mobile/JV announcement, Dec 21; Reuters, Dec 21; Via Satellite, Dec 21.</text>
+<text x="76" y="1860" font-size="20" fill="#8EABC3">global_space_inf · Facts, plans and analysis distinguished</text>
+</g></svg>

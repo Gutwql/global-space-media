@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#12365A"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39D0C3"/><stop offset="1" stop-color="#68A7FF"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><circle cx="920" cy="190" r="230" fill="#1C5D82" opacity=".18"/><circle cx="920" cy="190" r="155" fill="none" stroke="#63D9D0" stroke-width="2" opacity=".35"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#F4F8FC">
+<text x="68" y="86" font-size="28" letter-spacing="4" fill="#6DE1D5">GLOBAL SPACE INTELLIGENCE</text>
+<text x="68" y="142" font-size="26" fill="#A9C5DA">DECEMBER 23 · MORNING BRIEF</text>
+<text x="68" y="250" font-size="66" font-weight="700">Starship achieves its</text><text x="68" y="330" font-size="76" font-weight="700" fill="#73E1D6">first orbital double catch</text>
+<rect x="68" y="370" width="944" height="5" rx="2" fill="url(#ac)"/>
+<text x="68" y="435" font-size="34" font-weight="700" fill="#73E1D6">THE MILESTONE</text>
+<text x="68" y="490" font-size="29">On Flight 16, both Super Heavy and Starship returned</text><text x="68" y="535" font-size="29">to Starbase and were caught by the launch tower arms.</text>
+<text x="68" y="590" font-size="24" fill="#A9C5DA">Event dates: booster Dec 21 | ship Dec 22</text>
+<text x="68" y="675" font-size="35" font-weight="700">THREE VERIFIED FACTS</text>
+<rect x="68" y="710" width="944" height="130" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/><circle cx="112" cy="755" r="20" fill="#39D0C3"/><text x="104" y="765" font-size="24" fill="#071426" font-weight="700">1</text><text x="152" y="760" font-size="28">Dec 21: the Super Heavy V3 booster</text><text x="152" y="805" font-size="28">made its first successful tower catch.</text>
+<rect x="68" y="860" width="944" height="140" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/><circle cx="112" cy="907" r="20" fill="#39D0C3"/><text x="104" y="917" font-size="24" fill="#071426" font-weight="700">2</text><text x="152" y="910" font-size="28">Dec 22: Ship 43 returned after about 14</text><text x="152" y="955" font-size="28">Earth orbits and was caught by the tower.</text>
+<rect x="68" y="1020" width="944" height="125" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/><circle cx="112" cy="1065" r="20" fill="#39D0C3"/><text x="104" y="1075" font-size="24" fill="#071426" font-weight="700">3</text><text x="152" y="1070" font-size="28">The mission also deployed 24 Starlink V3</text><text x="152" y="1115" font-size="28">satellites, combining test and deployment.</text>
+<rect x="68" y="1185" width="944" height="245" rx="22" fill="#102E49" stroke="#347C91" stroke-width="2"/>
+<text x="104" y="1245" font-size="35" font-weight="700" fill="#73E1D6">INDUSTRY IMPLICATION</text>
+<text x="104" y="1305" font-size="28">Recovering both stages clears a major full-reuse hurdle.</text><text x="104" y="1350" font-size="28">Refurbishment time, reflight reliability, tower turnaround</text><text x="104" y="1395" font-size="28">and cost still need proof across future missions.</text>
+<text x="68" y="1505" font-size="35" font-weight="700" fill="#73E1D6">BOTTOM LINE</text>
+<text x="68" y="1565" font-size="30">The first full recovery of an orbital launch system</text><text x="68" y="1612" font-size="30">is achieved. Rapid, routine reuse remains unproven.</text>
+<text x="68" y="1710" font-size="30" font-weight="700">The test now: turnaround, reliability and cost.</text>
+<text x="68" y="1800" font-size="20" fill="#A9C5DA">Sources: SpaceX mission page, AP, Reuters, Spaceflight Now</text>
+<text x="68" y="1845" font-size="20" fill="#8EABC3">global_space_inf · Confirmed facts separated from targets</text>
+</g></svg>

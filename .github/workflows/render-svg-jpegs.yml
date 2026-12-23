@@ -34,16 +34,23 @@ jobs:
           fc-match 'Noto Sans CJK SC' | grep -qi 'Noto Sans CJK'
           npm install --no-save sharp
 
-      - name: Render SVG sources to RGB JPEG
+      - name: Render latest dated SVG sources to RGB JPEG
         run: |
           node <<'NODE'
           const sharp = require('sharp');
           const fs = require('fs');
-          const path = require('path');
           (async () => {
+            const dir = 'images/source';
+            const dates = fs.readdirSync(dir)
+              .map(name => name.match(/^(\\d{4}-\\d{2}-\\d{2})-zh\\.svg$/))
+              .filter(Boolean)
+              .map(match => match[1])
+              .sort();
+            if (!dates.length) throw new Error('No dated Chinese SVG source found');
+            const date = dates[dates.length - 1];
             for (const lang of ['zh', 'en']) {
-              const input = `images/source/2026-12-22-${lang}.svg`;
-              const output = `images/2026-12-22-${lang}.jpg`;
+              const input = `${dir}/${date}-${lang}.svg`;
+              const output = `images/${date}-${lang}.jpg`;
               if (!fs.existsSync(input)) throw new Error(`Missing source: ${input}`);
               await sharp(input, { density: 192 })
                 .resize(1080, 1920, { fit: 'fill' })
@@ -58,26 +65,27 @@ jobs:
               await sharp(output).rotate().jpeg().toBuffer();
               console.log(`PASS ${output}: ${meta.width}x${meta.height}, ${meta.format}, ${meta.space}, ${meta.channels} channels`);
             }
+            fs.writeFileSync('/tmp/render-date.txt', date);
           })().catch(e => { console.error(e); process.exit(1); });
           NODE
 
       - name: Commit rendered JPEGs
         run: |
+          DATE="$(cat /tmp/render-date.txt)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add images/2026-12-22-zh.jpg images/2026-12-22-en.jpg
-          git commit -m "Render 2026-12-22 bilingual brief JPEGs" || echo "No JPEG changes to commit"
+          git add "images/$DATE-zh.jpg" "images/$DATE-en.jpg"
+          git commit -m "Render $DATE bilingual brief JPEGs" || echo "No JPEG changes to commit"
           git pull --rebase origin main
           git push
 
       - name: Verify public raw URLs and decode JPEGs
         run: |
-          node <<'NODE'
+          DATE="$(cat /tmp/render-date.txt)"
+          node - "$DATE" <<'NODE'
           const sharp = require('sharp');
-          const urls = [
-            'https://raw.githubusercontent.com/Gutwql/global-space-media/main/images/2026-12-22-zh.jpg',
-            'https://raw.githubusercontent.com/Gutwql/global-space-media/main/images/2026-12-22-en.jpg'
-          ];
+          const date = process.argv[2];
+          const urls = ['zh', 'en'].map(lang => `https://raw.githubusercontent.com/Gutwql/global-space-media/main/images/${date}-${lang}.jpg`);
           const sleep = ms => new Promise(r => setTimeout(r, ms));
           (async () => {
             for (const url of urls) {

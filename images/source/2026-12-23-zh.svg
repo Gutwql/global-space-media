@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#12365A"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39D0C3"/><stop offset="1" stop-color="#68A7FF"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><circle cx="920" cy="190" r="230" fill="#1C5D82" opacity=".18"/><circle cx="920" cy="190" r="155" fill="none" stroke="#63D9D0" stroke-width="2" opacity=".35"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#F4F8FC">
+<text x="68" y="86" font-size="28" letter-spacing="4" fill="#6DE1D5">GLOBAL SPACE INTELLIGENCE</text>
+<text x="68" y="142" font-size="26" fill="#A9C5DA">12月23日 · 周三早间研究</text>
+<text x="68" y="250" font-size="66" font-weight="700">Starship首次实现</text><text x="68" y="330" font-size="76" font-weight="700" fill="#73E1D6">轨道级“双回收”</text>
+<rect x="68" y="370" width="944" height="5" rx="2" fill="url(#ac)"/>
+<text x="68" y="435" font-size="34" font-weight="700" fill="#73E1D6">核心事件</text>
+<text x="68" y="490" font-size="29">Flight 16任务中，Super Heavy助推器与Starship</text><text x="68" y="535" font-size="29">飞船先后返回Starbase，均被发射塔机械臂捕获。</text>
+<text x="68" y="590" font-size="24" fill="#A9C5DA">事件日期：助推器12月21日｜飞船12月22日</text>
+<text x="68" y="675" font-size="35" font-weight="700">三条核验事实</text>
+<rect x="68" y="710" width="944" height="130" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/><circle cx="112" cy="755" r="20" fill="#39D0C3"/><text x="104" y="765" font-size="24" fill="#071426" font-weight="700">1</text><text x="152" y="760" font-size="28">12月21日：Super Heavy V3助推器</text><text x="152" y="805" font-size="28">首次成功返回并被塔臂捕获。</text>
+<rect x="68" y="860" width="944" height="140" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/><circle cx="112" cy="907" r="20" fill="#39D0C3"/><text x="104" y="917" font-size="24" fill="#071426" font-weight="700">2</text><text x="152" y="910" font-size="28">12月22日：Ship 43完成约14圈地球轨道</text><text x="152" y="955" font-size="28">飞行后返回，并被发射塔机械臂捕获。</text>
+<rect x="68" y="1020" width="944" height="125" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/><circle cx="112" cy="1065" r="20" fill="#39D0C3"/><text x="104" y="1075" font-size="24" fill="#071426" font-weight="700">3</text><text x="152" y="1070" font-size="28">任务同时部署24颗Starlink V3卫星，</text><text x="152" y="1115" font-size="28">把技术验证与星座部署结合。</text>
+<rect x="68" y="1185" width="944" height="245" rx="22" fill="#102E49" stroke="#347C91" stroke-width="2"/>
+<text x="104" y="1245" font-size="35" font-weight="700" fill="#73E1D6">产业影响</text>
+<text x="104" y="1305" font-size="28">两级都能回收，意味着全系统复用迈过关键门槛。</text><text x="104" y="1350" font-size="28">但翻修周期、再次飞行可靠性、塔架周转与成本</text><text x="104" y="1395" font-size="28">仍需后续任务验证，单次捕获不等于成熟运营。</text>
+<text x="68" y="1505" font-size="35" font-weight="700" fill="#73E1D6">结论</text>
+<text x="68" y="1565" font-size="30">这是轨道级运载系统首次全系统回收成功，</text><text x="68" y="1612" font-size="30">但“快速重复使用”仍是下一道商业化考题。</text>
+<text x="68" y="1710" font-size="30" font-weight="700">真正的指标：周转时间、可靠性与单次成本。</text>
+<text x="68" y="1800" font-size="20" fill="#A9C5DA">来源：SpaceX官方任务页、AP、Reuters、Spaceflight Now</text>
+<text x="68" y="1845" font-size="20" fill="#8EABC3">global_space_inf · 已完成事实与未来目标严格区分</text>
+</g></svg>

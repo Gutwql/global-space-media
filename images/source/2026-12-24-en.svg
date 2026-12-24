@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#12365A"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39D0C3"/><stop offset="1" stop-color="#68A7FF"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><circle cx="900" cy="190" r="220" fill="#1C5D82" opacity=".2"/><circle cx="900" cy="190" r="150" fill="none" stroke="#63D9D0" stroke-width="2" opacity=".4"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#F4F8FC">
+<text x="68" y="82" font-size="27" letter-spacing="4" fill="#6DE1D5">GLOBAL SPACE INTELLIGENCE</text>
+<text x="68" y="137" font-size="26" fill="#A9C5DA">DECEMBER 24 · SPACE BRIEF</text>
+<text x="68" y="242" font-size="62" font-weight="700">Mars’ endurance champion</text>
+<text x="68" y="322" font-size="70" font-weight="700" fill="#73E1D6">Curiosity sets a record</text>
+<rect x="68" y="360" width="944" height="5" rx="2" fill="url(#ac)"/>
+<text x="68" y="425" font-size="32" font-weight="700" fill="#73E1D6">THE MILESTONE · DEC 23</text>
+<text x="68" y="478" font-size="28">NASA’s Curiosity has reached 5,112 Martian sols,</text>
+<text x="68" y="522" font-size="28">surpassing Opportunity’s previous mark of 5,111.</text>
+<text x="68" y="574" font-size="23" fill="#A9C5DA">A sol is a Martian day, not an Earth day.</text>
+<text x="68" y="650" font-size="34" font-weight="700">THREE VERIFIED FACTS</text>
+<rect x="68" y="680" width="944" height="142" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/>
+<circle cx="112" cy="725" r="20" fill="#39D0C3"/><text x="104" y="734" font-size="23" fill="#071426" font-weight="700">1</text>
+<text x="152" y="728" font-size="27">5,112 sols: one more than Opportunity’s 5,111.</text>
+<text x="152" y="778" font-size="25" fill="#A9C5DA">The record was reached on Dec. 23, 2026.</text>
+<rect x="68" y="840" width="944" height="142" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/>
+<circle cx="112" cy="885" r="20" fill="#39D0C3"/><text x="104" y="894" font-size="23" fill="#071426" font-weight="700">2</text>
+<text x="152" y="888" font-size="27">One sol lasts about 24 hours and 39 minutes.</text>
+<text x="152" y="938" font-size="25" fill="#A9C5DA">Curiosity’s total equals about 5,253 Earth days.</text>
+<rect x="68" y="1000" width="944" height="160" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/>
+<circle cx="112" cy="1045" r="20" fill="#39D0C3"/><text x="104" y="1054" font-size="23" fill="#071426" font-weight="700">3</text>
+<text x="152" y="1048" font-size="27">Its milestone selfie began with 57 MAHLI images,</text>
+<text x="152" y="1098" font-size="25" fill="#A9C5DA">then Mastcam views were added and stitched on Earth.</text>
+<rect x="68" y="1190" width="944" height="245" rx="22" fill="#102E49" stroke="#347C91" stroke-width="2"/>
+<text x="104" y="1250" font-size="34" font-weight="700" fill="#73E1D6">WHY IT MATTERS</text>
+<text x="104" y="1310" font-size="27">Long-lived operations connect scattered observations</text>
+<text x="104" y="1360" font-size="27">into a continuous geological record. Power management,</text>
+<text x="104" y="1410" font-size="27">hardware life and sustained science all matter.</text>
+<text x="68" y="1510" font-size="34" font-weight="700" fill="#73E1D6">BOTTOM LINE</text>
+<text x="68" y="1570" font-size="29">Deep-space exploration is not only about arrival;</text>
+<text x="68" y="1618" font-size="29">it is about staying operational and learning over time.</text>
+<text x="68" y="1720" font-size="29" font-weight="700">Reliability is a scientific capability.</text>
+<text x="68" y="1800" font-size="20" fill="#A9C5DA">Sources: NASA/JPL, Space.com, National Geographic</text>
+<text x="68" y="1845" font-size="20" fill="#8EABC3">global_space_inf · Confirmed milestones and planned events separated</text>
+</g></svg>

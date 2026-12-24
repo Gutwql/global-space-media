@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#12365A"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#39D0C3"/><stop offset="1" stop-color="#68A7FF"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><circle cx="900" cy="190" r="220" fill="#1C5D82" opacity=".2"/><circle cx="900" cy="190" r="150" fill="none" stroke="#63D9D0" stroke-width="2" opacity=".4"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#F4F8FC">
+<text x="68" y="82" font-size="27" letter-spacing="4" fill="#6DE1D5">GLOBAL SPACE INTELLIGENCE</text>
+<text x="68" y="137" font-size="26" fill="#A9C5DA">12月24日 · 航天早间观察</text>
+<text x="68" y="242" font-size="62" font-weight="700">火星上的“长跑冠军”</text>
+<text x="68" y="322" font-size="70" font-weight="700" fill="#73E1D6">Curiosity刷新纪录</text>
+<rect x="68" y="360" width="944" height="5" rx="2" fill="url(#ac)"/>
+<text x="68" y="425" font-size="32" font-weight="700" fill="#73E1D6">核心事件 · 12月23日达成</text>
+<text x="68" y="478" font-size="28">NASA的Curiosity累计运行达到5,112个火星日，</text>
+<text x="68" y="522" font-size="28">超过Opportunity此前保持的5,111个火星日纪录。</text>
+<text x="68" y="574" font-size="23" fill="#A9C5DA">注意：sol是火星日，不等于地球日。</text>
+<text x="68" y="650" font-size="34" font-weight="700">三条核验事实</text>
+<rect x="68" y="680" width="944" height="142" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/>
+<circle cx="112" cy="725" r="20" fill="#39D0C3"/><text x="104" y="734" font-size="23" fill="#071426" font-weight="700">1</text>
+<text x="152" y="728" font-size="27">5,112个sol：超过Opportunity的5,111个。</text>
+<text x="152" y="778" font-size="25" fill="#A9C5DA">纪录于2026年12月23日正式刷新。</text>
+<rect x="68" y="840" width="944" height="142" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/>
+<circle cx="112" cy="885" r="20" fill="#39D0C3"/><text x="104" y="894" font-size="23" fill="#071426" font-weight="700">2</text>
+<text x="152" y="888" font-size="27">一个火星日约24小时39分钟。</text>
+<text x="152" y="938" font-size="25" fill="#A9C5DA">累计相当于约5,253个地球日。</text>
+<rect x="68" y="1000" width="944" height="160" rx="18" fill="#153D5A" stroke="#347C91" stroke-width="2"/>
+<circle cx="112" cy="1045" r="20" fill="#39D0C3"/><text x="104" y="1054" font-size="23" fill="#071426" font-weight="700">3</text>
+<text x="152" y="1048" font-size="27">纪念自拍由57张MAHLI图像起步，</text>
+<text x="152" y="1098" font-size="25" fill="#A9C5DA">再由Mastcam补拍，并在地球拼接。</text>
+<rect x="68" y="1190" width="944" height="245" rx="22" fill="#102E49" stroke="#347C91" stroke-width="2"/>
+<text x="104" y="1250" font-size="34" font-weight="700" fill="#73E1D6">科学与工程意义</text>
+<text x="104" y="1310" font-size="27">长期可靠运行，让分散的地质观测形成连续记录。</text>
+<text x="104" y="1360" font-size="27">能源管理、机械臂寿命、软件维护与团队协作，</text>
+<text x="104" y="1410" font-size="27">共同决定深空任务能持续产出多少科学成果。</text>
+<text x="68" y="1510" font-size="34" font-weight="700" fill="#73E1D6">结论</text>
+<text x="68" y="1570" font-size="29">深空探测不仅要成功抵达，</text>
+<text x="68" y="1618" font-size="29">更要在异星环境中长期工作、持续学习。</text>
+<text x="68" y="1720" font-size="29" font-weight="700">可靠性本身，就是科学能力。</text>
+<text x="68" y="1800" font-size="20" fill="#A9C5DA">来源：NASA/JPL、Space.com、National Geographic</text>
+<text x="68" y="1845" font-size="20" fill="#8EABC3">global_space_inf · 已确认纪录与计划任务分开标注</text>
+</g></svg>

@@ -42,7 +42,7 @@ jobs:
           (async () => {
             const dir = 'images/source';
             const dates = fs.readdirSync(dir)
-              .map(name => name.match(/^(\d{4}-\d{2}-\d{2})-zh\.svg$/))
+              .map(name => name.match(/^(\d{4}-\d{2}-\d{2}(?:-\d{2})?)-zh\.svg$/))
               .filter(Boolean)
               .map(match => match[1])
               .sort();
